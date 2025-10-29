@@ -1,0 +1,7 @@
+{% extends 'books/base.html' %}
+{% block content %}
+<h2>Welcome to the Library Management System</h2>
+<a href="{% url 'books_list' %}">View Books</a> |
+<a href="{% url 'users_list' %}">View Users</a> |
+<a href="{% url 'groups_list' %}">View Groups</a>
+{% endblock %}
